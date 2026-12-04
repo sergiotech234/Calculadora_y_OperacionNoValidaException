@@ -1,7 +1,5 @@
-package PACKAGE_NAME;
-
-public class OperacionNoValidaException extends RuntimeException {
-  public OperacionNoValidaException(String message) {
-    super(message);
-  }
+public class OperacionNoValidaException extends Exception {
+    public OperacionNoValidaException(String message) {
+        super(message);
+    }
 }
